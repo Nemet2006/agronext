@@ -1,0 +1,1 @@
+ C:\\Users\\User\\OneDrive\\Desktop\\cottonscan\\build\\web\\flutter_service_worker.js C:\\Users\\User\\OneDrive\\Desktop\\cottonscan\\build\\web\\manifest.json:  C:\\Users\\User\\OneDrive\\Desktop\\cottonscan\\web\\flutter_service_worker.js C:\\Users\\User\\OneDrive\\Desktop\\cottonscan\\web\\index.html C:\\Users\\User\\OneDrive\\Desktop\\cottonscan\\web\\manifest.json
